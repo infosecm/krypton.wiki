@@ -1,4 +1,4 @@
-## ⚠️ Legacy cipher / hash error (OpenSSL)
+## ⚠️ Legacy cipher / hash error
 
 ### Problem
 You may encounter an error like this one after compiling on Windows and when using legacy algorithms such as Blowfish or MD4:
@@ -19,7 +19,6 @@ Ciphers like Blowfish (BF-CBC) and hashes like MD4 require the legacy provider, 
 
 ### Fix
 
-[!IMPORTANT]
 You must manually provide the OpenSSL legacy provider module.
 
 1. Locate the file legacy.dll
