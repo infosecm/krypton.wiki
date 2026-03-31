@@ -46,6 +46,4 @@ project_root/
 
 💡 Notes
 
-This only affects deprecated / legacy algorithms
-Modern algorithms (e.g., AES-GCM, SHA-256) work without this step
-This is expected behavior in OpenSSL ≥ 3.0
+This only affects deprecated / legacy algorithms. Modern algorithms (e.g., AES-GCM, SHA-256) work without this step. This is expected behavior in OpenSSL ≥ 3.0
