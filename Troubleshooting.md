@@ -25,21 +25,28 @@ You must manually provide the OpenSSL legacy provider module.
 1. Locate the file legacy.dll
 (typically found here):
 
+```bash
 C:\Program Files\OpenSSL-Win64\bin
+```
 
 2. Copy it into your project’s OpenSSL modules directory:
 
+```bash
 ..\lib\ossl-modules\
+```
 
-Ensure your folder structure looks like this:
+3. Ensure your folder structure looks like this:
 
+```bash
 project_root/
 ├── krypton/
 └── lib/
     └── ossl-modules/
         └── legacy.dll
+```
 
 💡 Notes
+
 This only affects deprecated / legacy algorithms
 Modern algorithms (e.g., AES-GCM, SHA-256) work without this step
 This is expected behavior in OpenSSL ≥ 3.0
