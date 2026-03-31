@@ -1,7 +1,7 @@
 ## ⚠️ Legacy cipher / hash error (OpenSSL)
 
 ### Problem
-You may encounter the following error when using legacy algorithms such as Blowfish or MD4:
+You may encounter the following error after compiling on Windows and when using legacy algorithms such as Blowfish or MD4:
 
 ```bash
 krypton -e blowfish -k secret -i msg.txt -o msg.enc
