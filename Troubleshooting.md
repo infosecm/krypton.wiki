@@ -10,13 +10,14 @@ krypton -e blowfish -k secret -i msg.txt -o msg.enc
 603E0000:error:12800067:DSO support routines:DSO_load:could not load the shared library:../openssl-3.6.1/crypto/dso/dso_lib.c:147:
 603E0000:error:07880025:common libcrypto routines:provider_init:reason(37):../openssl-3.6.1/crypto/provider_core.c:1026:name=legacy
 603E0000:error:0308010C:digital envelope routines:inner_evp_generic_fetch:unsupported:../openssl-3.6.1/crypto/evp/evp_fetch.c:376:Global default library context, Algorithm (BF-CBC : 17), Properties ()
+```
 
-Cause
+### Cause
 
 Modern OpenSSL versions (3.x) disable legacy algorithms by default.
 Ciphers like Blowfish (BF-CBC) and hashes like MD4 require the legacy provider, which is not loaded automatically.
 
-Fix
+### Fix
 
 [!IMPORTANT]
 You must manually provide the OpenSSL legacy provider module.
